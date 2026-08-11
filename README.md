@@ -1,203 +1,157 @@
+# Mihlali Mdlangazi
+
 <div align="center">
 
-<img src="https://github.com/MihlaliMdlangazi.png?size=180" width="150" alt="Mihlali Mdlangazi"/>
+<h1 style="color:#8B5CF6;">Mihlali Mdlangazi</h1>
 
-# ✿ Hello, I am Mihlali ✿
+<h3>Application Developer | Java & Spring Boot | AI Enthusiast</h3>
 
-### Software Developer · AI Enthusiast
+<p>
+Building practical software solutions with Java, Spring Boot, Python, REST APIs and AI.
+</p>
 
-Building practical software and AI solutions that turn ideas into useful
-digital experiences.
-
-<br>
-
-<a href="https://www.linkedin.com/in/mihlali-mdlangazi-94075b234/">
-  <img src="https://img.shields.io/badge/LinkedIn-C98F9F?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+<a href="https://www.linkedin.com/">
+<img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=flat-square&logo=linkedin&logoColor=white"/>
 </a>
-&nbsp;
+
+<a href="mailto:your-email@example.com">
+<img src="https://img.shields.io/badge/EMAIL-EA4335?style=flat-square&logo=gmail&logoColor=white"/>
+</a>
+
 <a href="https://github.com/MihlaliMdlangazi">
-  <img src="https://img.shields.io/badge/GitHub-6F6258?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+<img src="https://img.shields.io/badge/GITHUB-181717?style=flat-square&logo=github&logoColor=white"/>
+</a>
+
+<a href="https://mihlali-mdlangazi.github.io/">
+<img src="https://img.shields.io/badge/PORTFOLIO-8B5CF6?style=flat-square&logo=google-chrome&logoColor=white"/>
 </a>
 
 </div>
 
 ---
 
-## 🌷 About Me
+## 🔗 About Me
 
-I'm an Applications Development developer interested in software development,
-artificial intelligence, and building practical digital solutions.
+I am an **Application Developer** focused on building practical, scalable and user-friendly software solutions.
 
-I enjoy learning through projects and turning ideas into applications that
-people can actually use.
+My work focuses on **backend development, API development, databases, AI-powered applications and modern software engineering practices.**
 
-My recent work has focused on exploring AI-powered applications alongside
-software development projects.
+I enjoy taking an idea and turning it into a functional application that solves a real-world problem.
 
----
+### Current Focus
 
-## 💻 Languages & Tools
-
-### Languages
-
-![Java](https://img.shields.io/badge/Java-6F6258?style=flat-square&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-879B82?style=flat-square&logo=python&logoColor=white)
-![C%23](https://img.shields.io/badge/C%23-9B7E8E?style=flat-square&logo=csharp&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-C98F9F?style=flat-square&logo=javascript&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-6F6258?style=flat-square&logo=sqlite&logoColor=white)
-
-### Development
-
-![Spring Boot](https://img.shields.io/badge/Spring%20Boot-879B82?style=flat-square&logo=springboot&logoColor=white)
-![REST API](https://img.shields.io/badge/REST%20APIs-9B7E8E?style=flat-square&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-C98F9F?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-9B7E8E?style=flat-square&logo=css3&logoColor=white)
-
-### Databases & Tools
-
-![MySQL](https://img.shields.io/badge/MySQL-6F6258?style=flat-square&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-879B82?style=flat-square&logo=postgresql&logoColor=white)
-![Git](https://img.shields.io/badge/Git-C98F9F?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-6F6258?style=flat-square&logo=github&logoColor=white)
-![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ%20IDEA-9B7E8E?style=flat-square&logo=intellijidea&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-879B82?style=flat-square&logo=visualstudiocode&logoColor=white)
+- Building backend applications with **Java & Spring Boot**
+- Developing **REST APIs**
+- Working with **SQL, MySQL & PostgreSQL**
+- Exploring **Artificial Intelligence and Machine Learning**
+- Building practical **AI-powered applications**
+- Improving my software engineering and cloud development skills
 
 ---
 
-# 🌸 Recent Projects
+## 🛠️ Technical Arsenal
 
-## 🌷 SpeakSmartAI
+### Core Development
 
-**AI-powered literacy platform for South African learners from Grade R to Grade 12.**
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![C%23](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=csharp&logoColor=white)
 
-SpeakSmartAI focuses on helping learners improve reading, pronunciation,
-fluency, vocabulary, spelling, speaking confidence and comprehension.
+### Backend & APIs
 
-It is designed around South African learners and multilingual language support.
+![Spring](https://img.shields.io/badge/Spring-6DB33F?style=flat-square&logo=spring&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+![REST API](https://img.shields.io/badge/REST_API-005571?style=flat-square)
 
-**Focus:** AI · Literacy · Education · Language Technology
+### Databases
 
-[![View Project](https://img.shields.io/badge/View%20Project-C98F9F?style=for-the-badge)](https://github.com/MihlaliMdlangazi/SpeakSmartAI)
-[![Live Application](https://img.shields.io/badge/Live%20Application-879B82?style=for-the-badge)](https://spaksmart.lovable.app)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square)
 
----
+### Frontend
 
-## 🪻 StayVibe
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
 
-**AI-powered hotel review sentiment analysis application.**
+### AI & Data
 
-StayVibe uses Natural Language Processing to analyse hotel customer reviews
-and classify them as Positive, Neutral or Negative.
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![AI](https://img.shields.io/badge/Artificial_Intelligence-8B5CF6?style=flat-square)
+![Machine Learning](https://img.shields.io/badge/Machine_Learning-FF6F00?style=flat-square)
 
-The application provides an interactive dashboard, hotel exploration,
-statistics, insights and CSV export functionality.
+### Tools & DevOps
 
-**Focus:** NLP · Sentiment Analysis · Python · Data Visualisation
-
-[![View Project](https://img.shields.io/badge/View%20Project-9B7E8E?style=for-the-badge)](https://github.com/MihlaliMdlangazi/StayVibe)
-[![Live Application](https://img.shields.io/badge/Live%20Application-C98F9F?style=for-the-badge)](https://stayvibe.lovable.app)
-
----
-
-## 🎀 CreatorFlow AI
-
-**AI-powered content-generation platform.**
-
-CreatorFlow AI provides dedicated workspaces for generating:
-
-- Text
-- Code
-- Images
-- Audio
-
-The platform also includes projects, a prompt library, generation history
-and sharing functionality.
-
-**Focus:** AI · Content Generation · Productivity
-
-[![View Project](https://img.shields.io/badge/View%20Project-C98F9F?style=for-the-badge)](https://github.com/MihlaliMdlangazi/CreatorFlow-AI)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
 
 ---
 
-## 🌿 AI-Powered Workplace Productivity Assistant
+## 🚀 Featured Projects
 
-**AI-powered productivity application featuring:**
+### StayVibe
 
-- Email Generator
-- Task Planner
-- AI Chatbot
+An AI-powered hotel review sentiment analysis application that analyses customer reviews and provides insights into positive, neutral and negative feedback.
 
-The project explores how AI can support everyday workplace productivity
-through practical tools.
-
-**Focus:** AI · Productivity · Automation
-
-[![View Project](https://img.shields.io/badge/View%20Project-879B82?style=for-the-badge)](https://github.com/MihlaliMdlangazi/AI-Productivity-Assitant)
+**Technologies:** Python • Streamlit • NLP • Hugging Face • Plotly
 
 ---
 
-# 🎓 Academic Projects
+### SpeakSmartAI
 
-## 🛒 UniTrade
+An end-to-end AI-powered reading and language learning platform designed for South African learners.
 
-**A student marketplace platform developed for CPUT students.**
+The platform focuses on:
 
-UniTrade provides a university-focused environment where students can
-buy and sell goods and services within a trusted student community.
+- Reading
+- Pronunciation
+- Spelling
+- Vocabulary
+- Speaking
+- Comprehension
+- Multilingual South African language support
 
-**Focus:** Web Development · Marketplace · Student Solutions
-
-[![View Project](https://img.shields.io/badge/View%20Project-9B7E8E?style=for-the-badge)](https://github.com/MihlaliMdlangazi/UniTrade)
-
----
-
-## 🎀 AnimeStore
-
-**An online store focused on branded anime merchandise, clothing and
-animated-themed products.**
-
-The project explores the development of an online shopping experience
-centred around anime and animated products.
-
-**Focus:** Java · E-Commerce · Web Application
-
-[![View Project](https://img.shields.io/badge/View%20Project-C98F9F?style=for-the-badge)](https://github.com/MihlaliMdlangazi/AnimeStore)
+**Technologies:** AI • NLP • Speech • Web Technologies
 
 ---
 
-# 🌱 Currently Learning
+### UniTrade
 
-![Artificial Intelligence](https://img.shields.io/badge/Artificial%20Intelligence-C98F9F?style=flat-square)
-![Machine Learning](https://img.shields.io/badge/Machine%20Learning-879B82?style=flat-square)
-![Backend Development](https://img.shields.io/badge/Backend%20Development-9B7E8E?style=flat-square)
-![Cloud](https://img.shields.io/badge/Cloud%20Technologies-6F6258?style=flat-square)
+A marketplace platform designed to connect users with products and services through a modern digital marketplace.
 
----
-
-# 🎓 Education
-
-### Cape Peninsula University of Technology
-
-**ICT — Applications Development**
+**Technologies:** Java • Spring Boot • REST API • MySQL
 
 ---
 
-# 📊 GitHub Activity
+## 📊 GitHub
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=MihlaliMdlangazi&show_icons=true&hide_border=true&title_color=C98F9F&icon_color=9B7E8E&text_color=6F6258&bg_color=FAF7F2" height="165"/>
+<img src="https://github-readme-stats.vercel.app/api?username=MihlaliMdlangazi&show_icons=true&theme=dark&hide_border=true"/>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MihlaliMdlangazi&layout=compact&hide_border=true&title_color=C98F9F&text_color=6F6258&bg_color=FAF7F2" height="165"/>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=MihlaliMdlangazi&theme=dark&hide_border=true"/>
 
 </div>
 
 ---
 
+## 🎯 What I Am Working Towards
+
+Building software that is not only technically strong, but also **useful, accessible and capable of solving real-world problems.**
+
+I am particularly interested in opportunities involving:
+
+**Software Development • Backend Development • AI • Cloud • Application Development**
+
+---
+
 <div align="center">
 
-### ♡ Building · Learning · Creating
-
-✿ Thanks for visiting my profile ✿
+### Let's Build Something Meaningful.
 
 </div>
