@@ -142,7 +142,7 @@ A marketplace platform designed to connect users with products and services thro
 
 ## 🎯 What I Am Working Towards
 
-Building software that is not only technically strong, but also **useful, accessible and capable of solving real-world problems.**
+Building software that is not only technically strong, but also **useful, accessible and capable of solving real-world problems. **
 
 I am particularly interested in opportunities involving:
 
